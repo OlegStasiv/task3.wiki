@@ -45,6 +45,26 @@ Headers: Token:52e563af77e1467286b866521567bd11 <br>
     "id": 15 // id того , хто послав реквест на дружбу
 }
 
+**Decline friend request**
+POST http://localhost:3000/api/v1/friendships/destroy <br>
+Headers: Token:52e563af77e1467286b866521567bd11 <br>
+
+{ 
+    "id": 15 // id того , хто послав реквест на дружбу
+}
+
+**Show friends**
+GET http://localhost:3000/api/v1/friendships/my_friends <br>
+Headers: Token:52e563af77e1467286b866521567bd11 <br>
+
+**Delete friend**
+POST http://localhost:3000/api/v1/friendships/destroy <br>
+Headers: Token:52e563af77e1467286b866521567bd11 <br>
+
+{ 
+    "id": 15 // id того , хто послав реквест на дружбу
+}
+
 
 
 
