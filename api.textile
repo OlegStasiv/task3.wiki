@@ -57,6 +57,10 @@ Headers: Token:52e563af77e1467286b866521567bd11 <br>
 GET http://localhost:3000/api/v1/friendships/my_friends <br>
 Headers: Token:52e563af77e1467286b866521567bd11 <br>
 
+**Show who want add me to friend**
+GET http://localhost:3000/api/v1/friendships/who_want
+Headers: Token:52e563af77e1467286b866521567bd11 <br>
+
 **Delete friend**
 POST http://localhost:3000/api/v1/friendships/destroy <br>
 Headers: Token:52e563af77e1467286b866521567bd11 <br>
