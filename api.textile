@@ -1,0 +1,55 @@
+API Requests
+
+**Register new user** <br>
+POST http://localhost:3000/api/v1/users
+
+{  
+   "name":"Jesica",
+   "email":"Jesica@gmail.com",
+   "password":"123456",
+   "password_confirmation":"123456"
+}
+
+**Login** <br>
+POST http://localhost:3000/api/v1/users/login
+
+{ 
+    "email":"jesica@gmail.com",
+    "password":"123456"
+}
+
+**Edit profile** <br>
+POST http://localhost:3000/api/v1/users/profile <br>
+Headers: Token:265a21e040f84db7bb3962a197710239
+
+{ 
+    "name": "Monica",
+    "email": "monica@gmail.com",
+    "password": "1234567",
+    "password_confirmation": "1234567"
+}
+
+**Add friend request**
+POST http://localhost:3000/api/v1/friendships/ <br>
+Headers: Token:265a21e040f84db7bb3962a197710239 <br>
+
+{ 
+    "friend_id":"4" // id друга, якого хочеш добавити в друзі
+}
+
+**Accept friend request**
+POST http://localhost:3000/api/v1/friendships/update <br>
+Headers: Token:52e563af77e1467286b866521567bd11 <br>
+
+{ 
+    "id": 15 // id того , хто послав реквест на дружбу
+}
+
+
+
+
+
+
+
+
+
