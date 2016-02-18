@@ -84,8 +84,9 @@ Headers: Token:018a73c9a6b9465494cd452ececc234b <br>
 {
     "conversation_id":""-id розмови між користувачами
 }
-
-
+**Show conversation details**
+GET http://localhost:3000/api/v1/conversations/show <br>
+Headers: Token:018a73c9a6b9465494cd452ececc234b <br>
 
 
 
