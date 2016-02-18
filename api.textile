@@ -68,7 +68,15 @@ Headers: Token:52e563af77e1467286b866521567bd11 <br>
 { 
     "id": 15 // id того , хто послав реквест на дружбу
 }
+**Create message**
+POST http://localhost:3000/api/v1/messages <br>
+Headers: Token:018a73c9a6b9465494cd452ececc234b <br>
 
+{
+    "conversation_id": ,-id розмови між користувачами
+    "body":"",-текст повідовмлення
+    "user_id":1-id відправника повідомлення
+}
 
 
 
